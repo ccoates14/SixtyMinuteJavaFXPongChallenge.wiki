@@ -1,3 +1,3 @@
 Welcome to the SixtyMinuteJavaFXPongChallenge wiki!
 
-This repo is to represent a personal challenge I gave myself of building the classic game of [Pong](https://en.wikipedia.org/wiki/Pong) within 60 minutes using Java Fx. I finished the challenge and unfortunately went over by fifteen minutes. The final result is not as nice as I would have liked and the code perhaps is not as eloquent as it could have due to me rushing to meet 60 minutes, however, I plan on creating a new branch to make more robust and complete version of the game of Pong. 
+This repo is to represent a personal challenge I gave myself of building the classic game of [Pong](https://en.wikipedia.org/wiki/Pong) within 60 minutes using Java Fx and not necessarily to write elegant code. I finished the challenge and unfortunately went over by fifteen minutes. Following this, I plan on creating a second branch showing a more complete and robust version of Pong in Java Fx. 
